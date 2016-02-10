@@ -1,1 +1,1 @@
-Пассивный DPI
+[Типы DPI](https://github.com/ValdikSS/blockcheck/wiki/Типы-DPI)
